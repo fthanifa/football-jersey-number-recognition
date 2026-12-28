@@ -1,0 +1,21 @@
+version,model,subset,accuracy,precision_macro,recall_macro,f1_macro
+v2,CustomCNN,overall (101 classes),0.9754,0.6524,0.6451,0.6430
+v2,CustomCNN,numbers only,0.9312,0.7500,0.7451,0.7452
+v2,ResNet-50,overall (101 classes),0.9755,0.7393,0.6652,0.6956
+v2,ResNet-50,numbers only,0.9128,0.7364,0.7135,0.7229
+v2,Ensemble,overall (101 classes),0.9777,0.7018,0.6663,0.6798
+v2,Ensemble,numbers only,0.9338,0.7638,0.7541,0.7572
+v2.1,CustomCNN seed 42 (no TTA),overall (101 classes),0.9763,0.6485,0.6351,0.6375
+v2.1,CustomCNN seed 42 (no TTA),numbers only,0.9355,0.7682,0.7585,0.7592
+v2.1,CustomCNN seed 42,overall (101 classes),0.9762,0.6822,0.6463,0.6573
+v2.1,CustomCNN seed 42,numbers only,0.9343,0.7450,0.7301,0.7302
+v2.1,CustomCNN seed 43,overall (101 classes),0.9747,0.6773,0.6279,0.6451
+v2.1,CustomCNN seed 43,numbers only,0.9290,0.7682,0.7433,0.7467
+v2.1,CustomCNN seed 44,overall (101 classes),0.9759,0.7284,0.6603,0.6827
+v2.1,CustomCNN seed 44,numbers only,0.9359,0.7648,0.7542,0.7539
+v2.1,ResNet-50 (no stem maxpool),overall (101 classes),0.9789,0.7051,0.6888,0.6938
+v2.1,ResNet-50 (no stem maxpool),numbers only,0.9334,0.7474,0.7339,0.7350
+v2.1,CustomCNN 3-seed ensemble,overall (101 classes),0.9760,0.7075,0.6484,0.6696
+v2.1,CustomCNN 3-seed ensemble,numbers only,0.9369,0.7772,0.7647,0.7637
+v2.1,Ensemble (3 CNNs + ResNet),overall (101 classes),0.9779,0.7325,0.6751,0.6966
+v2.1,Ensemble (3 CNNs + ResNet),numbers only,0.9411,0.7691,0.7530,0.7555
