@@ -83,14 +83,13 @@ Test accuracy matches or beats validation accuracy for every model (e.g. CustomC
 
 ```
 ├── notebooks/
-│   ├── jersey_number_recognition.ipynb      # v1 (submitted version)
-│   └── jersey_number_recognition_v2.ipynb   # v2.1: improved pipeline, with outputs
-├── figures/                                 # v1 figures
+│   └── jersey_number_recognition_v2.ipynb   # v2.1: full pipeline (data → training → evaluation), with outputs
 ├── results/
-│   ├── model_comparison.csv                 # v1 test metrics
-│   └── model_comparison_v2.csv              # v2 / v2.1 test metrics
+│   └── model_comparison_v2.csv              # v2 / v2.1 test-set metrics
 └── README.md
 ```
+
+The v1 (submitted) results above come from the original report. All training curves, confusion matrices, per-class charts and sample predictions for v2.1 are saved as outputs inside the notebook.
 
 ## Setup
 
